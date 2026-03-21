@@ -64,6 +64,17 @@ body {
   margin-top: 4px;
 }
 
+.vpn-tip {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: inline-block;
+}
+
 /* Now Playing */
 .now-playing {
   background: linear-gradient(135deg, var(--bg-card), #1a3550);
